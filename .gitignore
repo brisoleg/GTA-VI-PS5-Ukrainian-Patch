@@ -1,0 +1,8 @@
+# build outputs and game/translation data are never committed
+*.elf
+*.bin
+*.o
+*.z
+*.tsv
+*.log
+SHA256SUMS
